@@ -1,0 +1,6 @@
+pip install tensorflow opencv-python matplotlib numpy scikit-learn
+tensorflow
+opencv-python
+numpy
+matplotlib
+scikit-learn
